@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "mozilla-mobile/firefox-ios",
+  "fork_repository": "linuxerlv/kpool-eval-mozilla-mobile-firefox-ios",
+  "started_at": "2026-12-03T13:08:56.353583+00:00",
+  "cutoff": "2026-11-03T13:08:56.353583+00:00",
+  "consistency": "paginated_live_with_overlap",
+  "complete": true,
+  "streams": {
+    "open_activity": {
+      "complete": true,
+      "count": 1435
+    },
+    "recent_closed_activity": {
+      "complete": true,
+      "count": 613
+    },
+    "recent_commits": {
+      "complete": true,
+      "count": 287
+    }
+  },
+  "errors": [],
+  "last_successful_cursor": null,
+  "default_branch": "main",
+  "upstream_head": "2e324ce9d14ec2d024067145b26504fdb5e260fd",
+  "issues": 1656,
+  "pull_requests": 392,
+  "cursor": "2026-12-03T13:08:56.353583+00:00",
+  "finished_at": "2026-12-03T13:10:10.834878+00:00"
+}

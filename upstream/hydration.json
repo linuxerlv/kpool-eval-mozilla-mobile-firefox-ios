@@ -1,0 +1,37 @@
+{
+  "repository": "mozilla-mobile/firefox-ios",
+  "items": [
+    {
+      "number": 35935,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 35891,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 27064,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 36063,
+      "kind": "pull_requests",
+      "complete": true
+    },
+    {
+      "number": 36691,
+      "kind": "pull_requests",
+      "complete": true
+    },
+    {
+      "number": 36071,
+      "kind": "pull_requests",
+      "complete": true
+    }
+  ],
+  "errors": [],
+  "all_conversations_complete": false
+}
